@@ -1,10 +1,9 @@
 
 def max_sum_subarray(nums, k):
-    # Sum the first k items
+
     current_sum = sum(nums[:k])
     max_sum = current_sum
 
-    # Slide the window
     for i in range(k, len(nums)):
         current_sum += nums[i]
         current_sum -= nums[i - k]
